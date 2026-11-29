@@ -1,0 +1,60 @@
+{
+  "version": 3,
+  "skills": {
+    "microsoft-foundry": {
+      "source": "microsoft/azure-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/microsoft/azure-skills.git",
+      "skillPath": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
+      "skillFolderHash": "6e4e8508e6b94a33a1320081bfa956d28f1a51e1",
+      "installedAt": "2026-11-28T14:45:58.004Z",
+      "updatedAt": "2026-11-28T14:45:58.004Z"
+    },
+    "browse": {
+      "source": "/home/yourusername/.config/nvm/versions/node/v26.13.1/lib/node_modules/browse/skills/browse",
+      "sourceType": "local",
+      "sourceUrl": "/home/yourusername/.config/nvm/versions/node/v26.13.1/lib/node_modules/browse/skills/browse",
+      "skillFolderHash": "79c5492a9adb1b8761ab9347022c88cca07c29b003c6cbc9d1e65e8857af92b8",
+      "installedAt": "2026-11-28T21:10:40.274Z",
+      "updatedAt": "2026-11-28T21:10:40.274Z"
+    },
+    "cli-setup": {
+      "source": "/home/yourusername/.config/browserbase/skills/auto.dev/cli-setup-4j68kq",
+      "sourceType": "local",
+      "sourceUrl": "/home/yourusername/.config/browserbase/skills/auto.dev/cli-setup-4j68kq",
+      "skillFolderHash": "b0c113127370c8ceba642c3a894f78bf635d6b95e0e379b8e6ec257fd8f9d86e",
+      "installedAt": "2026-11-28T21:58:27.255Z",
+      "updatedAt": "2026-11-28T21:58:27.255Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "commit": "e7fd0e9e52f029fe87729d8185cb8caf7049f678",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "installedAt": "2026-11-28T21:58:31.054Z",
+      "updatedAt": "2026-11-28T21:58:31.054Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed",
+    "openclaw"
+  ]
+}
